@@ -113,6 +113,30 @@ main h2 {
   margin-bottom: 8px;
 }
 
+footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--green-blue);
+  padding: 16px;
+  margin: 0;
+  margin-top: 128px;
+  color: white;
+}
+
+footer * {
+  margin: 16px;
+}
+
+footer .img-container {
+  height: 350px;
+  width: auto;
+}
+
+footer img {
+  height: 100%;
+}
+
 @media (max-width: 1000px) and (min-width: 431px) {
   .header-img-container {
     display: inline-block;
@@ -131,6 +155,15 @@ main h2 {
   .header-img-container > p {
     bottom: -100%;
   }
+  footer .img-container {
+    overflow: hidden;
+    width: 35%;
+  }
+  footer img {
+    width: 100%;
+    object-fit: cover;
+    object-position: center;
+  }
 }
 
 @media (max-width: 430px) {
@@ -143,5 +176,18 @@ main h2 {
     position: static;
     width: 90vw;
     margin: 16px;
+  }
+
+  footer {
+    display: block;
+  }
+  footer .img-container {
+    overflow: hidden;
+    width: 90%;
+  }
+  footer img {
+    width: 100%;
+    object-fit: cover;
+    object-position: center;
   }
 }
