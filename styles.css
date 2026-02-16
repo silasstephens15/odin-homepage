@@ -71,12 +71,34 @@ h1 {
   display: none;
 }
 
+@media (max-width: 1000px) and (min-width: 431px) {
+  .header-img-container {
+    display: inline-block;
+    margin-right: -10%;
+    margin-top: -35%;
+  }
+  header p {
+    padding-right: 10%;
+    height: 110%;
+    margin-left: 10%;
+  }
+  .head {
+    text-align: center;
+    margin-left: 24px;
+  }
+  .header-img-container > p {
+    bottom: -100%;
+  }
+}
+
 @media (max-width: 430px) {
   header {
+    display: flex;
     flex-direction: column;
   }
 
   header img {
+    position: static;
     width: 90vw;
     margin: 16px;
   }
