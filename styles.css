@@ -71,6 +71,48 @@ h1 {
   display: none;
 }
 
+.project-container {
+  margin: 12px;
+  padding: 16px;
+  display: grid;
+  gap: 10%;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  grid-template-rows: auto;
+}
+
+main h2 {
+  margin: 16px;
+}
+
+.project {
+  padding: 16px;
+  box-shadow: 2px 2px 8px;
+}
+
+.project img {
+  width: 32px;
+  height: 32px;
+  margin: 0 4px;
+}
+
+.project-name {
+  display: flex;
+  padding: 4px;
+}
+
+.project-name h3 {
+  margin-right: 90px;
+}
+
+.project .img {
+  width: 100%;
+  min-height: 200px;
+  background-color: gray;
+  color: white;
+  text-align: center;
+  margin-bottom: 8px;
+}
+
 @media (max-width: 1000px) and (min-width: 431px) {
   .header-img-container {
     display: inline-block;
